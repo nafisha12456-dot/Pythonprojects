@@ -1,19 +1,24 @@
-balance = 0
+descriptions = []
+amounts = []
+categories = []
+
 while True:
-    print("1. Add Money  2. Spend Money  3. Check Balance  4. Exit")
+    print("1. Add Expense  2. Total & Category-wise  3. Exit")
     ch = int(input("Enter choice: "))
     if ch == 1:
-        amt = int(input("Enter amount: "))
-        balance = balance + amt
+        d = input("Enter description: ")
+        c = input("Enter category (Food/Travel/Other): ")
+        a = float(input("Enter amount: "))
+        descriptions.append(d)
+        categories.append(c)
+        amounts.append(a)
     elif ch == 2:
-        amt = int(input("Enter amount: "))
-        if amt <= balance:
-            balance = balance - amt
-        else:
-            print("Insufficient Balance")
+        print("Total Spending =", sum(amounts))
+        for cat in set(categories):
+            total = 0
+            for i in range(len(categories)):
+                if categories[i] == cat:
+                    total = total + amounts[i]
+            print(cat, "=", total)
     elif ch == 3:
-        print("Balance =", balance)
-    elif ch == 4:
         break
-    else:
-        print("Invalid Choice")

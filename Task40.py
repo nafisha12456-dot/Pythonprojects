@@ -1,5 +1,3 @@
-age = int(input("Enter age: "))
-if age >= 18:
-    print("Eligible to vote")
-else:
-    print("Not eligible to vote")
+numbers = [10, 50, 20, 90, 30]
+print("Minimum =", min(numbers))
+print("Maximum =", max(numbers))

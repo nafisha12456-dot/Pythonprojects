@@ -1,6 +1,5 @@
-n=int(input("enter a number"))
-s=0
-for i in range(1 ,n+1):
-    s+=i
-    print("sum=",s)
-    
+list1 = [10, 20, 30]
+list2 = []
+for item in list1:
+    list2.append(item)
+print(list2)

@@ -1,8 +1,10 @@
-balance = 5000
-amount = int(input("Enter amount to withdraw: "))
-
-if amount <= balance:
-    print("Withdrawal Successful")
-    print("Remaining Balance =", balance - amount)
-else:
-    print("Insufficient Balance")
+numbers = [10, 15, 20, 25, 30]
+even = []
+odd = []
+for n in numbers:
+    if n % 2 == 0:
+        even.append(n)
+    else:
+        odd.append(n)
+print("Even list:", even)
+print("Odd list:", odd)

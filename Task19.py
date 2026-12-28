@@ -1,3 +1,4 @@
-n = int(input("Enter number: "))
-print("Square =", n * n)
-print("Cube =", n * n * n)
+fruits = ["Apple", "Banana", "Mango"]
+removed = fruits.pop()
+print("Removed:", removed)
+print(fruits)

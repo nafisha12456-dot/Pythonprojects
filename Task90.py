@@ -1,9 +1,9 @@
-units = int(input("Enter units: "))
-if units <= 100:
-    bill = units * 3
-elif units <= 200:
-    bill = 100*3 + (units-100)*5
-else:
-    bill = 100*3 + 100*5 + (units-200)*7
+table = []
+for i in range(1, 11):
+    row = []
+    for j in range(1, 11):
+        row.append(i * j)
+    table.append(row)
 
-print("Bill =", bill)
+for row in table:
+    print(row)

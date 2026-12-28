@@ -1,7 +1,4 @@
-a = [1, 2, 3]
-b = a
-c = [1, 2, 3]
-
-print(a is b)
-print(a is c)
-print(a is not c)
+list1 = [1, 2, 3]
+list2 = [4, 5, 6]
+result = list1 + list2
+print(result)

@@ -1,15 +1,20 @@
-print("Menu: 1. Biryani 200  2. Pizza 300  3. Burger 100")
-total = 0
-while True:
-    choice = int(input("Enter item (0 to finish): "))
-    if choice == 0:
-        break
-    qty = int(input("Enter qty: "))
-    if choice == 1:
-        total = total + 200 * qty
-    elif choice == 2:
-        total = total + 300 * qty
-    elif choice == 3:
-        total = total + 100 * qty
+students = []
+attendance = []  # list of lists
 
-print("Final Bill =", total)
+n = int(input("How many students: "))
+days = int(input("How many days: "))
+
+for i in range(n):
+    name = input("Enter student name: ")
+    students.append(name)
+    print("Enter P for Present, A for Absent for", name)
+    daily = []
+    for d in range(days):
+        s = input(f"Day {d+1}: ").upper()
+        daily.append(s)
+    attendance.append(daily)
+
+for i in range(n):
+    present = attendance[i].count("P")
+    percentage = present / days * 100
+    print(students[i], "- Present:", present, "/", days, "- Percentage:", percentage, "%")

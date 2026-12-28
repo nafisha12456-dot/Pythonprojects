@@ -1,7 +1,12 @@
-n = int(input("Enter number: "))
-last = n % 10
-first = n
-while first >= 10:
-    first = first // 10
-print("First Digit =", first)
-print("Last Digit =", last)
+numbers = [10, 20, 30, 40]
+sorted_flag = True
+for i in range(len(numbers)-1):
+    if numbers[i] > numbers[i+1]:
+        sorted_flag = False
+        break
+
+if sorted_flag:
+    print("Sorted")
+else:
+    print("Not Sorted")
+    

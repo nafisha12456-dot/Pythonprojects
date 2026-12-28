@@ -1,5 +1,2 @@
-n=int(input("enter anumber:"))
-if n%2==0:
-   print("even number")
-else:
-   print("odd number") 
+fruits = ["Apple", "Banana", "Mango"]
+print("Orange" not in fruits)

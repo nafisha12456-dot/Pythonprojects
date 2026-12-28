@@ -1,9 +1,8 @@
-a = 10
-b = 5
-
-print(a > b)
-print(a < b)
-print(a == b)
-print(a != b)
-print(a >= b)
-print(a <= b)
+cities = ["Hyderabad", "Chennai", "Delhi"]
+city = input("Enter city to remove: ")
+if city in cities:
+    cities.remove(city)
+    print(city, "removed")
+else:
+    print(city, "not found")
+print(cities)

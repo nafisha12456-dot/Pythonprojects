@@ -1,4 +1,3 @@
-a=17
-b=5
-print("quotient:",a//b)
-print("remainder:",a%b)
+students = ["Anu", "Priya", "Siri"]
+students.insert(0, "Madhu")
+print(students)

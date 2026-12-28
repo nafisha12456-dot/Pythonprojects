@@ -1,9 +1,2 @@
-name = "Nafisha"
-roll = 100
-marks = 55
-grade = "c+"
-
-print("Name:", name)
-print("Roll No:", roll)
-print("Marks:", marks)
-print("Grade:", grade)
+lst=[1,2,3,4,5,6,7,8,9]
+print(lst)

@@ -1,14 +1,32 @@
-print("Movies: 1. Pushpa  2. Kalki")
-movie = input("Enter movie: ")
-qty = int(input("Enter tickets: "))
-print("1. Normal Rs.150  2. Premium Rs.250")
-seat = int(input("Select seat: "))
+products = ["Rice", "Oil", "Sugar"]
+stock = [50, 30, 40]
 
-if seat == 1:
-    price = 150
-else:
-    price = 250
-
-total = qty * price
-print("Movie:", movie)
-print("Total Amount =", total)
+while True:
+    print("1. View Stock  2. Sale  3. Purchase  4. Exit")
+    ch = int(input("Enter choice: "))
+    if ch == 1:
+        for i in range(len(products)):
+            print(products[i], "-", stock[i])
+    elif ch == 2:
+        p = input("Enter product: ")
+        if p in products:
+            index = products.index(p)
+            qty = int(input("Enter sale qty: "))
+            if qty <= stock[index]:
+                stock[index] = stock[index] - qty
+                print("Updated Stock =", stock[index])
+            else:
+                print("Not enough stock")
+        else:
+            print("Product not found")
+    elif ch == 3:
+        p = input("Enter product: ")
+        if p in products:
+            index = products.index(p)
+            qty = int(input("Enter purchase qty: "))
+            stock[index] = stock[index] + qty
+            print("Updated Stock =", stock[index])
+        else:
+            print("Product not found")
+    elif ch == 4:
+        break

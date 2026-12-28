@@ -1,7 +1,2 @@
-a = 100
-b = 220
-temp = a
-a = b
-b = temp
-print("a =", a)
-print("b =", b)
+fruits = ["Apple", "Banana", "Mango", "Orange"]
+print(fruits[3])

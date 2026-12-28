@@ -1,10 +1,5 @@
-a = 10
-b = 5
-
-print("Addition:", a+b)
-print("Subtraction:", a-b)
-print("Multiplication:", a*b)
-print("Division:", a/b)
-print("Floor Division:", a//b)
-print("Modulus:", a%b)
-print("Power:", a**b)
+numbers = [10, 20, 30]
+numbers.append(40)
+numbers.append(50)
+numbers.append(60)
+print(numbers)

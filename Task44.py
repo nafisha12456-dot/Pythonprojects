@@ -1,5 +1,5 @@
-ch = input("Enter character: ")
-if ch in "aeiouAEIOU":
-    print("Vowel")
-else:
-    print("Consonant")
+numbers = [10, 20, 30, 40]
+total = 0
+for n in numbers:
+    total = total + n
+print("Sum =", total)

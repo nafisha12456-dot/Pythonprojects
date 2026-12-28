@@ -1,10 +1,6 @@
-basic = float(input("Enter basic salary: "))
-hra = basic * 20 / 100
-da = basic * 10 / 100
-gross = basic + hra + da
-deduction = gross * 5 / 100
-net = gross - deduction
+matrix = [[1, 2, 3],
+          [4, 5, 6],
+          [7, 8, 9]]
 
-print("Gross Salary =", gross)
-print("Deduction =", deduction)
-print("Net Salary =", net)
+for row in matrix:
+    print(row)

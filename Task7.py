@@ -1,5 +1,2 @@
-a = 101
-b = 220
-a, b = b, a
-print("a =", a)
-print("b =", b)
+fruits = ["Apple", "Banana", "Mango", "Orange"]
+print(fruits[0])

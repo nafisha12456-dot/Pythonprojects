@@ -1,5 +1,2 @@
-n = 110
-print(float(n))
-print(str(n))
-print(type(float(n)))
-print(type(str(n)))
+fruits = ["Apple", "Banana", "Mango", "Orange"]
+print(fruits[-1])

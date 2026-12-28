@@ -1,2 +1,2 @@
-r = float(input("Enter radius: "))
-print("Area =", 3.14 * r * r)
+numbers = [10, 20, 30, 40, 50]
+print(numbers[::-1])

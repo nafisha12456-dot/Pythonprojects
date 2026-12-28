@@ -1,7 +1,6 @@
-for n in range(2, 101):
-    count = 0
-    for i in range(1, n + 1):
-        if n % i == 0:
-            count = count + 1
-    if count == 2:
-        print(n)
+numbers = [10, 20, 30, 40, 50]
+k = int(input("Enter K: "))
+k = k % len(numbers)
+result = numbers[-k:] + numbers[:-k]
+print(result)
+# If K=2 Output: [40, 50, 10, 20, 30]

@@ -1,6 +1,4 @@
-a,b = 12,18
-gcd = 1
-for i in range(1, min(a,b)+1):
-    if a%i==0 and b%i==0:
-        gcd = i
-print(gcd)
+numbers = [1, 2, 4, 5, 6]
+n = 6
+total = n * (n + 1) // 2
+print("Missing =", total - sum(numbers))

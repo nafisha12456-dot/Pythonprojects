@@ -1,3 +1,2 @@
-a = int(input("Enter first number: "))
-b = int(input("Enter second number: "))
-print("Sum =", a + b)
+numbers = [10, 20, 30, 40, 50]
+print(numbers[-3:])

@@ -1,5 +1,5 @@
-n = input("Enter number: ")
-for d in "0123456789":
-    if d in n:
-        print(d, ":", n.count(d))
-
+numbers = [10, 20, 30, 20, 10]
+if numbers == numbers[::-1]:
+    print("Palindrome")
+else:
+    print("Not Palindrome")

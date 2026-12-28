@@ -1,3 +1,3 @@
-basic = float(input("Enter basic salary: "))
-allowance = float(input("Enter allowances: "))
-print("Total Salary =", basic + allowance)
+fruits = ["Apple", "Banana", "Mango"]
+fruits.remove("Banana")
+print(fruits)

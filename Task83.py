@@ -1,3 +1,4 @@
-for i in range(1 ,101):
-    if i % 3==0 and i %5==0:
-        print(i)
+words = ["apple", "banana", "cat", "strawberry", "dog", "computer"]
+result = [w for w in words if len(w) > 5]
+print(result)
+# Output: ['banana', 'strawberry', 'computer']

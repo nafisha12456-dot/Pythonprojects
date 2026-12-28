@@ -1,6 +1,2 @@
-units = 100
-rate = 5
-
-bill = units * rate
-
-print("Electricity Bill:", bill)
+fruits = ["Apple", "Banana", "Mango"]
+print(fruits.index("Mango"))

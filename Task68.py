@@ -1,7 +1,5 @@
-a,b = 12,18
-lcm = max(a,b)
-while True:
-    if lcm%a==0 and lcm%b==0:
+numbers = [1, 2, 3, 4, 3, 5]
+for n in numbers:
+    if numbers.count(n) > 1:
+        print("Duplicate =", n)
         break
-    lcm += 1
-print(lcm)

@@ -1,7 +1,7 @@
-n=int(input("enter a number"))
-count=0
-while n>0:
-    count+=1
-    n//=10
-    print("digits=",count)
-    
+list1 = [10, 20, 30, 40]
+list2 = [30, 40, 50, 60]
+common = []
+for n in list1:
+    if n in list2 and n not in common:
+        common.append(n)
+print(common)

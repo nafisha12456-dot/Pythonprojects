@@ -1,12 +1,10 @@
-n = int(input("Enter number: "))
-temp = n
-total = 0
-while n > 0:
-    digit = n % 10
-    total = total + digit * digit * digit
-    n = n // 10
-
-if temp == total:
-    print("Armstrong")
-else:
-    print("Not Armstrong")
+numbers = [10, -5, 20, -3, 30, -1]
+neg = []
+pos = []
+for n in numbers:
+    if n < 0:
+        neg.append(n)
+    else:
+        pos.append(n)
+print(neg + pos)
+# Output: [-5, -3, -1, 10, 20, 30]

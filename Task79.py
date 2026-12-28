@@ -1,4 +1,4 @@
-for i in range(1, 6):
-    for j in range(1, i + 1):
-        print(j, end="")
-    print()
+numbers = [10, 20, 30, 40, 50, 60, 70]
+size = int(input("Enter chunk size: "))
+for i in range(0, len(numbers), size):
+    print(numbers[i:i+size])

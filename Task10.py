@@ -1,3 +1,2 @@
-name = input("Enter your name: ")
-age = input("Enter your age: ")
-print("Welcome", name, "Your age is", age)
+numbers = [10, 20, 30, 40, 50]
+print(numbers[0:3])

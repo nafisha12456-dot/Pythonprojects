@@ -1,7 +1,7 @@
-n=int(input("enter a number:"))
-total=0
-s=0
-while n > 0:
-    s += n %10
-    n//=10
-    print("sum=",s)
+list1 = [10, 20, 30, 40]
+list2 = [30, 40, 50, 60]
+result = []
+for n in list1:
+    if n not in list2:
+        result.append(n)
+print(result)

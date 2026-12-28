@@ -1,6 +1,5 @@
-a = True
-b = False
-
-print(a and b)
-print(a or b)
-print(not a)
+fruits = ["Apple", "Banana", "Mango", "Orange"]
+index = int(input("Enter index: "))
+removed = fruits.pop(index)
+print("Removed:", removed)
+print(fruits)

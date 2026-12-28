@@ -1,13 +1,23 @@
-print("1. Rs. 199 - 1.5GB/day")
-print("2. Rs. 299 - 2GB/day")
-print("3. Rs. 499 - 3GB/day")
-choice = int(input("Select plan: "))
+names = []
+marks = []
 
-if choice == 1:
-    print("Amount = 199")
-elif choice == 2:
-    print("Amount = 299")
-elif choice == 3:
-    print("Amount = 499")
-else:
-    print("Invalid Plan")
+while True:
+    print("1. Add Student  2. Display  3. Class Average  4. Exit")
+    ch = int(input("Enter choice: "))
+    if ch == 1:
+        name = input("Enter name: ")
+        mark = int(input("Enter marks: "))
+        names.append(name)
+        marks.append(mark)
+    elif ch == 2:
+        for i in range(len(names)):
+            print(names[i], "-", marks[i])
+    elif ch == 3:
+        if len(marks) > 0:
+            print("Class Average =", sum(marks) / len(marks))
+        else:
+            print("No students")
+    elif ch == 4:
+        break
+    else:
+        print("Invalid Choice")

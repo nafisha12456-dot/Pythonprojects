@@ -1,19 +1,39 @@
-score = 0
+names = []
+phones = []
 
-print("Q1. What is 2+2?")
-ans = input("Answer: ")
-if ans == "4":
-    score = score + 1
-
-print("Q2. Capital of India?")
-ans = input("Answer: ")
-if ans.lower() == "delhi":
-    score = score + 1
-
-print("Q3. Python is a programming language? (yes/no)")
-ans = input("Answer: ")
-if ans.lower() == "yes":
-    score = score + 1
-
-# Add 7 more questions same way
-print("Final Score =", score, "/ 10")
+while True:
+    print("1. Add  2. Search  3. Update  4. Delete  5. View All  6. Exit")
+    ch = int(input("Enter choice: "))
+    if ch == 1:
+        names.append(input("Enter name: "))
+        phones.append(input("Enter phone: "))
+        print("Contact Added")
+    elif ch == 2:
+        name = input("Enter name to search: ")
+        if name in names:
+            i = names.index(name)
+            print(name, "-", phones[i])
+        else:
+            print("Not Found")
+    elif ch == 3:
+        name = input("Enter name to update: ")
+        if name in names:
+            i = names.index(name)
+            phones[i] = input("Enter new phone: ")
+            print("Updated")
+        else:
+            print("Not Found")
+    elif ch == 4:
+        name = input("Enter name to delete: ")
+        if name in names:
+            i = names.index(name)
+            names.pop(i)
+            phones.pop(i)
+            print("Deleted")
+        else:
+            print("Not Found")
+    elif ch == 5:
+        for i in range(len(names)):
+            print(names[i], "-", phones[i])
+    elif ch == 6:
+        break

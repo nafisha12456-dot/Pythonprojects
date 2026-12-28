@@ -1,5 +1,3 @@
-for i in range(1, 11):
-    for j in range(1 ,11):
-        print(i,"x",j,"=",i*j)
-        print()
-        
+squares = [x*x for x in range(1, 21)]
+print(squares)
+# Output: [1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225, 256, 289, 324, 361, 400]

@@ -1,6 +1,3 @@
-n = 55
-
-if n % 5 == 0 and n % 11 == 0:
-    print("Divisible by 5 and 11")
-else:
-    print("Not divisible")
+numbers = [10, 20, 30, 40]
+numbers.clear()
+print(numbers)

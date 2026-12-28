@@ -1,8 +1,7 @@
-for n in range(1, 1001):
-    temp = n
-    rev = 0
-    while temp > 0:
-        rev = rev * 10 + (temp % 10)
-        temp = temp // 10
-    if rev == n:
-        print(n)
+list1 = [10, 20, 30]
+list2 = [30, 40, 50]
+union = []
+for n in list1 + list2:
+    if n not in union:
+        union.append(n)
+print(union)
